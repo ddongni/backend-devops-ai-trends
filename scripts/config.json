@@ -1,0 +1,18 @@
+{
+  "title": "Backend, DevOps & AI trends",
+  "tagline": "Daily snapshot of backend, infrastructure and DevOps news, new projects, releases, and the AI models and serving stacks behind them.",
+  "keywords": ["ai", "agi", "llms?", "gpts?", "chatgpt", "claude", "gemini", "openai", "anthropic", "agents?", "agentic", "mcp", "inference", "rag",
+               "embeddings?", "vector", "gpus?", "cuda", "fine-?tun\\w*", "models?",
+               "backend", "api", "apis", "server", "servers", "database", "databases", "postgres(ql)?", "mysql", "sqlite", "redis", "valkey", "kafka",
+               "sql", "distributed", "microservices?", "scal\\w+", "latency", "performance", "cache", "caching", "queue",
+               "devops", "sre", "kubernetes", "k8s", "docker", "containers?", "terraform", "opentofu", "ansible", "ci/?cd", "aws", "gcp", "azure",
+               "cloud", "linux", "observability", "monitoring", "outage", "incident", "postmortem",
+               "go", "golang", "rust", "java", "kotlin", "python", "node(\\.js)?"],
+  "lobsters_tags": ["devops", "databases", "distributed", "linux", "networking", "go", "rust", "security", "ai", "performance", "scaling", "unix", "virtualization"],
+  "github_topics": ["llm", "ai-agents", "mcp", "backend", "devops", "kubernetes", "database", "self-hosted"],
+  "release_repos": ["nodejs/node", "golang/go", "rust-lang/rust", "kubernetes/kubernetes", "docker/compose", "hashicorp/terraform", "opentofu/opentofu",
+                    "postgres/postgres", "redis/redis", "valkey-io/valkey", "grafana/grafana", "prometheus/prometheus", "apache/kafka",
+                    "ollama/ollama", "vllm-project/vllm", "huggingface/text-generation-inference", "langchain-ai/langchain"],
+  "huggingface": true,
+  "arxiv_query": "cat:cs.CL OR cat:cs.AI OR cat:cs.LG OR cat:cs.DC"
+}

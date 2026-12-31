@@ -1,4 +1,4 @@
-name: Daily AI trends digest
+name: Daily backend, DevOps & AI trends digest
 
 on:
   schedule:
@@ -29,5 +29,5 @@ jobs:
             echo "No changes"
             exit 0
           fi
-          git commit -m "docs: AI trends digest $(date -u +%Y-%m-%d)"
+          git commit -m "docs: backend, DevOps & AI trends digest $(date -u +%Y-%m-%d)"
           git push
