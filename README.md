@@ -2,68 +2,67 @@
 
 Daily snapshot of backend, infrastructure and DevOps news, new projects, releases, and the AI models and serving stacks behind them. Collected daily by a scheduled GitHub Action ([scripts/digest.py](scripts/digest.py), sources in [scripts/config.json](scripts/config.json)).
 
-## Latest: 2027-01-01
+## Latest: 2027-01-02
 
 Daily snapshot of backend, infrastructure and DevOps news, new projects, releases, and the AI models and serving stacks behind them. Collected automatically from public APIs.
 
 ## Hacker News
 
-- [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) — 1403 points, [486 comments](https://news.ycombinator.com/item?id=51133672)
-- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) — 895 points, [608 comments](https://news.ycombinator.com/item?id=51134890)
-- [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) — 854 points, [212 comments](https://news.ycombinator.com/item?id=51136885)
-- [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212) — 390 points, [154 comments](https://news.ycombinator.com/item?id=51138850)
-- [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409) — 351 points, [199 comments](https://news.ycombinator.com/item?id=51139409)
-- [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) — 343 points, [60 comments](https://news.ycombinator.com/item?id=51131787)
-- [Every new Democrat in the House has campaign money from people at Anthropic](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic) — 323 points, [176 comments](https://news.ycombinator.com/item?id=51137223)
-- ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/) — 268 points, [155 comments](https://news.ycombinator.com/item?id=51132881)
-- [OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/) — 260 points, [265 comments](https://news.ycombinator.com/item?id=51133791)
-- [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) — 195 points, [137 comments](https://news.ycombinator.com/item?id=51139415)
+- [Ask HN: What career will you switch to when AI replaces developers?](https://news.ycombinator.com/item?id=51146328) — 550 points, [1083 comments](https://news.ycombinator.com/item?id=51146328)
+- [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014) — 528 points, [466 comments](https://news.ycombinator.com/item?id=51147014)
+- [Silicon Valley's obsession with AI looks a lot like religion (2024)](https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/) — 453 points, [399 comments](https://news.ycombinator.com/item?id=51147543)
+- [Tell HN: You can't ever change your Anthropic email](https://news.ycombinator.com/item?id=51145835) — 425 points, [289 comments](https://news.ycombinator.com/item?id=51145835)
+- [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) — 380 points, [227 comments](https://news.ycombinator.com/item?id=51147905)
+- [Newer Claude seems more willing to implement user tracking](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking) — 302 points, [111 comments](https://news.ycombinator.com/item?id=51148557)
+- [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) — 244 points, [114 comments](https://news.ycombinator.com/item?id=51154827)
+- [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265) — 228 points, [34 comments](https://news.ycombinator.com/item?id=51152038)
+- [Crusader Kings III and AI Use](https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/) — 109 points, [151 comments](https://news.ycombinator.com/item?id=51148392)
+- [DINO.mp4: A tiny vision model compiled to H.264](https://github.com/dimentary/dino-mp4) — 90 points, [6 comments](https://news.ycombinator.com/item?id=51147777)
 
 ## Lobsters
 
-- [The Mac I Want is Linux](https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/) — 38 points · linux, mac · [discuss](https://lobste.rs/s/ejjfrn)
-- [I send HTML email, and you probably should, too](https://roblillack.net/write-html-email) — 42 points · a11y, email, unix · [discuss](https://lobste.rs/s/xgv2np)
-- [Sysadmins: Just use RSA-4096 and stop caring](https://just-use-rsa-4096-and-stop-caring.com/) — 36 points · cryptography, security · [discuss](https://lobste.rs/s/qudndk)
-- [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/) — 4 points · security · [discuss](https://lobste.rs/s/qythxe)
-- [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) — 25 points · security · [discuss](https://lobste.rs/s/wmwpyr)
-- [Maybe We're All A Bit Liable?](https://leejo.github.io/2026/12/31/liability/) — 29 points · security · [discuss](https://lobste.rs/s/0sdx8h)
-- [I just stole $960 from the lemmy.1095.me spambots](https://fedia.io/m/fediverse@lemmy.world/t/4716636) — 109 points · security · [discuss](https://lobste.rs/s/qx84tq)
-- [Cookies refreshed: RFC 10025](https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/) — 10 points · networking · [discuss](https://lobste.rs/s/yvvcny)
-- [Supporting UTF-16/32 in ClickHouse](https://hp77-creator.github.io/blogs/clickhouse-utf-bom-support) — 1 points · databases · [discuss](https://lobste.rs/s/4exoau)
-- [FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett](https://www.youtube.com/watch?v=ec9bL6xDotI) — 10 points · ai, video · [discuss](https://lobste.rs/s/dfykch)
+- [Agents Don’t Hallucinate](https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/) — 73 points · ai · [discuss](https://lobste.rs/s/y8xygr)
+- [Doing more with less in the age of AI](https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/) — 11 points · ai, programming · [discuss](https://lobste.rs/s/uhjlwk)
+- [The Mac I Want is Linux](https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/) — 100 points · linux, mac · [discuss](https://lobste.rs/s/ejjfrn)
+- [a busy three months](https://bal-e.org/speed/krabby/2027/a-busy-three-months/) — 5 points · rust · [discuss](https://lobste.rs/s/srglcb)
+- [Qubes virtio-gpu Technical Preview](https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790) — 20 points · linux, osdev, virtualization · [discuss](https://lobste.rs/s/gmvfn9)
+- [Lisp interpreter in SQL](https://explainextended.com/2025/12/31/happy-new-year-17/) — 9 points · databases · [discuss](https://lobste.rs/s/zautck)
+- [I send HTML email, and you probably should, too](https://roblillack.net/write-html-email) — 56 points · a11y, email, unix · [discuss](https://lobste.rs/s/xgv2np)
+- [Sysadmins: Just use RSA-4096 and stop caring](https://just-use-rsa-4096-and-stop-caring.com/) — 57 points · cryptography, security · [discuss](https://lobste.rs/s/qudndk)
+- [Cookies refreshed: RFC 10025](https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/) — 34 points · networking · [discuss](https://lobste.rs/s/yvvcny)
+- [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) — 32 points · security · [discuss](https://lobste.rs/s/wmwpyr)
 
 ## New GitHub repos (last 7 days)
 
-- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) ★4448 · Python — Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
-- [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) ★2165 · TypeScript — GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google F
-- [anomalyco/bleed](https://github.com/anomalyco/bleed) ★1365 — A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.
-- [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) ★1185 · JavaScript — Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps fact
-- [every-app/openhawk](https://github.com/every-app/openhawk) ★685 · TypeScript — The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.
-- [alesha-pro/Tundra](https://github.com/alesha-pro/Tundra) ★484 · C++ — Ampere-first LLM inference engine.
-- [yetone/ichor](https://github.com/yetone/ichor) ★269 — Ichor: 100% self-hosted, zero-GC, zero-LLVM systems language with native ARM64/x86-64/Wasm32 backends, Octagon DBM proofs, static capabilities, and built-in DB/
-- [hawerjamon/graphify](https://github.com/hawerjamon/graphify) ★208 · Python — What is graphify?
-- [boracomet/goatbase](https://github.com/boracomet/goatbase) ★126 · Go — 1:1 Supabase clone written in Go. High performance, one program, PostgreSQL plus SQLite support.
-- [pusherka999/devops](https://github.com/pusherka999/devops) ★104 · Python — Интерактивный курс DevOps и SRE для Ubuntu. 24 недели, лабораторные Bash, задачи Python и подготовка к собеседованию.
-- [WhoisMonesh/kube-forge](https://github.com/WhoisMonesh/kube-forge) ★91 · Go — Independent, lightweight Kubernetes certification simulator (CKA/CKAD/CKS/KCNA/KCSA) with k3s, xterm.js, noVNC Firefox docs, seeded randomized tasks, and zero e
-- [1atex/VeyShell](https://github.com/1atex/VeyShell) ★54 · Rust — SSH, SFTP, RDP, VNC and Telnet client for Windows with tabbed sessions, server monitoring, X11, local MCP and optional self-hosted encrypted sync. Preview build
+- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) ★5667 · Python — Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
+- [colombo-77/Trapman](https://github.com/colombo-77/Trapman) ★2759 · JavaScript — Endless honeypot maze for AI attack agents
+- [anomalyco/bleed](https://github.com/anomalyco/bleed) ★2337 — A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.
+- [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) ★2181 · TypeScript — GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google F
+- [every-app/openhawk](https://github.com/every-app/openhawk) ★730 · TypeScript — The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.
+- [7shdcd77cb-ship-it/awesome-free-ai-apis](https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis) ★383 · Python — 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — b
+- [yetone/ichor](https://github.com/yetone/ichor) ★278 — Ichor: 100% self-hosted, zero-GC, zero-LLVM systems language with native ARM64/x86-64/Wasm32 backends, Octagon DBM proofs, static capabilities, and built-in DB/
+- [wenfengwang/paddock](https://github.com/wenfengwang/paddock) ★229 · Go — #1 open-source platform for building self-improving, always-on agents at scale.
+- [boracomet/goatbase](https://github.com/boracomet/goatbase) ★128 · Go — 1:1 Supabase clone written in Go. High performance, one program, PostgreSQL plus SQLite support.
+- [pusherka999/devops](https://github.com/pusherka999/devops) ★102 · Python — Интерактивный курс DevOps и SRE для Ubuntu. 24 недели, лабораторные Bash, задачи Python и подготовка к собеседованию.
+- [WhoisMonesh/kube-forge](https://github.com/WhoisMonesh/kube-forge) ★95 · Go — Independent Kubernetes certification simulator (CKA/CKAD/CKS/KCNA/KCSA + 20 Capstone SEV-1 labs — 248 tasks) with k3s, zero-install browser WASM, xterm.js, noVN
+- [k1yr5/mothlight](https://github.com/k1yr5/mothlight) ★38 · JavaScript — Hold a light up to your server: a single-file, zero-dependency Node.js tool for live logs, listening ports, processes, resource use and SQLite files. Read-only,
 
 ## Releases this week
 
 - [nodejs/node v27.0.0-alpha.0.6.0](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0) · 2026-12-30
 - [opentofu/opentofu v1.13.14](https://github.com/opentofu/opentofu/releases/tag/v1.13.14) · 2026-12-28
-- [vllm-project/vllm v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) · 2026-12-25
 - [langchain-ai/langchain langchain-core==1.9.8](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8) · 2026-12-29
 
 ## Trending on Hugging Face
 
-- [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) · automatic-speech-recognition · ♥3870
-- [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) · any-to-any · ♥990
-- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) · image-text-to-text · ♥12724
-- [sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2) · text-to-video · ♥698
-- [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) · text-generation · ♥1256
-- [neuphonic/neutts-mini-1](https://huggingface.co/neuphonic/neutts-mini-1) · text-to-speech · ♥1028
-- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) · image-text-to-text · ♥2617
-- [inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash) · image-text-to-text · ♥674
+- [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) · automatic-speech-recognition · ♥4346
+- [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) · any-to-any · ♥1124
+- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) · image-text-to-text · ♥12909
+- [sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2) · text-to-video · ♥774
+- [neuphonic/neutts-mini-1](https://huggingface.co/neuphonic/neutts-mini-1) · text-to-speech · ♥1123
+- [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) · image-text-to-text · ♥5575
+- [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) · text-generation · ♥1349
+- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) · image-text-to-text · ♥2704
 
 ## New on arXiv
 
@@ -82,5 +81,6 @@ Daily snapshot of backend, infrastructure and DevOps news, new projects, release
 
 ## Archive
 
+- [2027-01-02](digests/2027/01/2027-01-02.md)
 - [2027-01-01](digests/2027/01/2027-01-01.md)
 - [2026-12-31](digests/2026/12/2026-12-31.md)
